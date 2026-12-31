@@ -21,17 +21,19 @@
 
 ### 2.1 主定理、推论与第 8 节局部比较
 
-| 论文结果 | Lean 定理 | 文件与行号 | 状态 | 外部公理依赖 |
+> 以下定理均位于 `UniformTuran` 命名空间。
+
+| 论文结果 | Lean 定理 | 文件与行号 | 状态 | 外部公理 |
 | --- | --- | --- | --- | --- |
-| Theorem 1.1 (`thm:main`) | `UniformTuran.thm_main` → `thm_main_holds` | [Statements.lean](MathPaper/UniformTuran/Statements.lean#L25) → [TheoremMain.lean](MathPaper/UniformTuran/TheoremMain.lean#L810) | **确认通过** | `directed_turan_unweighted`, `thm_palette` |
-| Corollary 1.2 (`cor:loss`) | `UniformTuran.cor_loss` | [AsymptoticLoss.lean](MathPaper/UniformTuran/AsymptoticLoss.lean#L1794) | **确认通过** | `directed_turan_unweighted`, `thm_palette` |
-| Theorem 1.3 (`thm:general`, 一般阈值 $Q_k$) | `UniformTuran.thm_general` → `thm_general_holds` | [Statements.lean](MathPaper/UniformTuran/Statements.lean#L42) → [TheoremGeneral.lean](MathPaper/UniformTuran/TheoremGeneral.lean#L536) | **确认通过** | `directed_turan_unweighted`, `thm_palette` |
-| Theorem 1.3 (`thm:general`, $k=4,5,6$ 小参数表) | `UniformTuran.thm_general_small` → `thm_general_small_holds` | [Statements.lean](MathPaper/UniformTuran/Statements.lean#L50) → [TheoremGeneralSmall.lean](MathPaper/UniformTuran/TheoremGeneralSmall.lean#L17) | **确认通过** | `directed_turan_unweighted`, `thm_palette` |
-| Theorem 1.4 (`thm:DP`) | `UniformTuran.thm_DP` | [DualDP.lean](MathPaper/UniformTuran/DualDP.lean#L3032) | **确认通过** | 无（仅标准公理） |
-| Thm 1.4 后续推论（非最终多项式 / 严格大于归一化 DP） | `dualDPColorFunction_not_eventually_polynomial`、`odd_density_strictly_gt_dualDP_normalized` | [AsymptoticLoss.lean](MathPaper/UniformTuran/AsymptoticLoss.lean#L1908), [L1967](MathPaper/UniformTuran/AsymptoticLoss.lean#L1967) | **确认通过** | 前者仅标准公理；后者继承 `thm_main` |
-| Corollary `cor:degree` (Sec 9.2) | `UniformTuran.cor_degree` | [AlgebraicDegree.lean](MathPaper/UniformTuran/AlgebraicDegree.lean#L1473) | **确认通过** | `directed_turan_unweighted`, `thm_palette` |
-| Corollary `cor:unimarg` (Sec 10) | `UniformTuran.cor_unimarg` | [UniformMarginals.lean](MathPaper/UniformTuran/UniformMarginals.lean#L308) | **确认通过** | 无（仅标准公理） |
-| Lemma 8.1 (`lem:local`) | `UniformTuran.standardTemplateLocalComparisonTarget_holds` | [Section7LocalMain.lean](MathPaper/UniformTuran/Section7LocalMain.lean#L409) | **确认通过** | 无（仅标准公理） |
+| Theorem 1.1 (`thm:main`) | `thm_main` → `thm_main_holds` | [Statements.lean:25](MathPaper/UniformTuran/Statements.lean#L25) → [TheoremMain.lean:810](MathPaper/UniformTuran/TheoremMain.lean#L810) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Corollary 1.2 (`cor:loss`) | `cor_loss` | [AsymptoticLoss.lean:1794](MathPaper/UniformTuran/AsymptoticLoss.lean#L1794) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Theorem 1.3 (`thm:general`, $Q_k$) | `thm_general` → `thm_general_holds` | [Statements.lean:42](MathPaper/UniformTuran/Statements.lean#L42) → [TheoremGeneral.lean:536](MathPaper/UniformTuran/TheoremGeneral.lean#L536) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Theorem 1.3（$k=4,5,6$） | `thm_general_small` → `thm_general_small_holds` | [Statements.lean:50](MathPaper/UniformTuran/Statements.lean#L50) → [TheoremGeneralSmall.lean:17](MathPaper/UniformTuran/TheoremGeneralSmall.lean#L17) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Theorem 1.4 (`thm:DP`) | `thm_DP` | [DualDP.lean:3032](MathPaper/UniformTuran/DualDP.lean#L3032) | **通过** | 仅标准公理 |
+| Thm 1.4 后续推论 | `dualDPColorFunction_not_eventually_polynomial`、`odd_density_strictly_gt_dualDP_normalized` | [AsymptoticLoss.lean:1908](MathPaper/UniformTuran/AsymptoticLoss.lean#L1908), [1967](MathPaper/UniformTuran/AsymptoticLoss.lean#L1967) | **通过** | 前者仅标准；后者继承 `thm_main` |
+| Corollary `cor:degree` (Sec 9.2) | `cor_degree` | [AlgebraicDegree.lean:1473](MathPaper/UniformTuran/AlgebraicDegree.lean#L1473) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Corollary `cor:unimarg` (Sec 10) | `cor_unimarg` | [UniformMarginals.lean:308](MathPaper/UniformTuran/UniformMarginals.lean#L308) | **通过** | 仅标准公理 |
+| Lemma 8.1 (`lem:local`) | `standardTemplateLocalComparisonTarget_holds` | [Section7LocalMain.lean:409](MathPaper/UniformTuran/Section7LocalMain.lean#L409) | **通过** | 仅标准公理 |
 
 ### 2.2 主体核心引理与备注（Sections 2–9）
 
@@ -96,7 +98,7 @@
 | Appendix B.1 奇数极大 | `UniformTuran.appendixB1_odd_max` | [AppendixBCounts.lean](MathPaper/UniformTuran/AppendixBCounts.lean#L656) | **确认通过**（仅标准公理） |
 | Appendix B.2 循环移位计数 | `UniformTuran.appendixB2_cyclic_shift` | [AppendixBCounts.lean](MathPaper/UniformTuran/AppendixBCounts.lean#L841) | **确认通过**（仅标准公理） |
 | Appendix B.2 普通移位计数 | `UniformTuran.appendixB2_ordinary_shift` | [AppendixBCounts.lean](MathPaper/UniformTuran/AppendixBCounts.lean#L1135) | **确认通过**（仅标准公理） |
-| Appendix B.3 `k = 5, q = 4` 有限检查 | `UniformTuran.appendixB3_k5_q4_check` | [AppendixBCounts.lean](MathPaper/UniformTuran/AppendixBCounts.lean#L1870) | **确认通过**（仅标准公理） |
+| Appendix B.3（`k=5, q=4` 有限检查） | `UniformTuran.appendixB3_k5_q4_check` | [AppendixBCounts.lean](MathPaper/UniformTuran/AppendixBCounts.lean#L1870) | **确认通过**（仅标准公理） |
 
 > 论文第 11 节中的开放问题讨论本质上不属于形式命题，不纳入定理清单。
 
