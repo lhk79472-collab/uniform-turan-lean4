@@ -1,0 +1,2 @@
+import MathPaper.UniformTuran.Section5FinalAssembly
+#print axioms UniformTuran.aux_partition_arcFree_of_defect_upper
