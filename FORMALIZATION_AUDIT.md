@@ -27,8 +27,8 @@
 | --- | --- | --- | --- | --- |
 | Theorem 1.1 (`thm:main`) | `thm_main` → `thm_main_holds` | [Statements.lean:25](MathPaper/UniformTuran/Statements.lean#L25) → [TheoremMain.lean:810](MathPaper/UniformTuran/TheoremMain.lean#L810) | **通过** | `directed_turan_unweighted`, `thm_palette` |
 | Corollary 1.2 (`cor:loss`) | `cor_loss` | [AsymptoticLoss.lean:1794](MathPaper/UniformTuran/AsymptoticLoss.lean#L1794) | **通过** | `directed_turan_unweighted`, `thm_palette` |
-| Theorem 1.3 (`thm:general`, $Q_k$) | `thm_general` → `thm_general_holds` | [Statements.lean:42](MathPaper/UniformTuran/Statements.lean#L42) → [TheoremGeneral.lean:536](MathPaper/UniformTuran/TheoremGeneral.lean#L536) | **通过** | `directed_turan_unweighted`, `thm_palette` |
-| Theorem 1.3（$k=4,5,6$） | `thm_general_small` → `thm_general_small_holds` | [Statements.lean:50](MathPaper/UniformTuran/Statements.lean#L50) → [TheoremGeneralSmall.lean:17](MathPaper/UniformTuran/TheoremGeneralSmall.lean#L17) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Theorem 1.3 (`thm:general`, `Q_k`) | `thm_general` → `thm_general_holds` | [Statements.lean:42](MathPaper/UniformTuran/Statements.lean#L42) → [TheoremGeneral.lean:536](MathPaper/UniformTuran/TheoremGeneral.lean#L536) | **通过** | `directed_turan_unweighted`, `thm_palette` |
+| Theorem 1.3（`k=4,5,6`） | `thm_general_small` → `thm_general_small_holds` | [Statements.lean:50](MathPaper/UniformTuran/Statements.lean#L50) → [TheoremGeneralSmall.lean:17](MathPaper/UniformTuran/TheoremGeneralSmall.lean#L17) | **通过** | `directed_turan_unweighted`, `thm_palette` |
 | Theorem 1.4 (`thm:DP`) | `thm_DP` | [DualDP.lean:3032](MathPaper/UniformTuran/DualDP.lean#L3032) | **通过** | 仅标准公理 |
 | Thm 1.4 后续推论 | `dualDPColorFunction_not_eventually_polynomial`、`odd_density_strictly_gt_dualDP_normalized` | [AsymptoticLoss.lean:1908](MathPaper/UniformTuran/AsymptoticLoss.lean#L1908), [1967](MathPaper/UniformTuran/AsymptoticLoss.lean#L1967) | **通过** | 前者仅标准；后者继承 `thm_main` |
 | Corollary `cor:degree` (Sec 9.2) | `cor_degree` | [AlgebraicDegree.lean:1473](MathPaper/UniformTuran/AlgebraicDegree.lean#L1473) | **通过** | `directed_turan_unweighted`, `thm_palette` |
@@ -44,9 +44,9 @@
 | Lemma 2.2 (`lem:free`) | `pairClosure_admissible` + `density_le_pairClosurePalette` + `auxLoopless_of_admissible` + `auxTFree_of_admissible` | [PairClosure.lean](MathPaper/UniformTuran/PairClosure.lean#L14), [Palette.lean](MathPaper/UniformTuran/Palette.lean#L86), [Free.lean](MathPaper/UniformTuran/Free.lean#L64), [TFree.lean](MathPaper/UniformTuran/TFree.lean#L144) | **确认通过** | 四部分完整覆盖 |
 | Lemma 2.3 (`lem:polynomial`) | `bk_eq_bipPolynomial_of_pos` + `eq_asymptotic_Bk` | [ForestPolynomialExtend.lean](MathPaper/UniformTuran/ForestPolynomialExtend.lean#L69), [AsymptoticLoss.lean](MathPaper/UniformTuran/AsymptoticLoss.lean#L1691) | **确认通过** | 含多项式恒等式与前四项系数 |
 | Remark 2.4 (`rem:fourperm`) | `UniformTuran.rem_fourperm` | [AppendixACoupling.lean](MathPaper/UniformTuran/AppendixACoupling.lean#L1224) | **确认通过** | 仅标准公理 |
-| Remark 2.5 (`rem:small`, $q=1$) | `UniformTuran.rem_small_q1` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L71) | **确认通过** | 仅依赖 `thm_palette` |
-| Remark 2.5 (`rem:small`, $k=3$ 回拉) | `UniformTuran.rem_small_k3_pullback` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L137) | **确认通过** | 仅依赖 `thm_palette` |
-| Remark 2.5 (`rem:small`, $k=3$ 下界) | `UniformTuran.rem_small_k3_lower` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L385) | **确认通过** | 仅依赖 `thm_palette` |
+| Remark 2.5 (`rem:small`, `q=1`) | `UniformTuran.rem_small_q1` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L71) | **确认通过** | 仅依赖 `thm_palette` |
+| Remark 2.5 (`rem:small`, `k=3` 回拉) | `UniformTuran.rem_small_k3_pullback` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L137) | **确认通过** | 仅依赖 `thm_palette` |
+| Remark 2.5 (`rem:small`, `k=3` 下界) | `UniformTuran.rem_small_k3_lower` | [RemarksAndSmall.lean](MathPaper/UniformTuran/RemarksAndSmall.lean#L385) | **确认通过** | 仅依赖 `thm_palette` |
 | Lemma 3.1 (`lem:weights`) | `weights_bound` + `weights_bound_exists` | [Weights.lean](MathPaper/UniformTuran/Weights.lean#L279), [WeightsExists.lean](MathPaper/UniformTuran/WeightsExists.lean#L43) | **确认通过** | 含最大值存在性与 $M = k(1-d)$ 界 |
 | 无权有向 Turán 引理（外部引用 [LW, Lemma 6]） | `axiom directed_turan_unweighted` | [LayerDefects.lean](MathPaper/UniformTuran/LayerDefects.lean#L41) | **外部文献公理** | 精确收窄至无权版本（定义于 `Fin n`） |
 | Eq. (3.2) (`eq:CW`, 加权有向 Turán 不等式) | `theorem directed_turan_weighted` | [LayerDefects.lean](MathPaper/UniformTuran/LayerDefects.lean#L55) | **确认通过（已证）** | 已由 `directed_turan_unweighted` 经正支撑克隆与有理逼近严格证出 |
@@ -160,7 +160,7 @@
    - 三元组精确对应 `(k, p, r, d) = (4, 7, 0, 3), (5, 5, 2, 4), (6, 7, 5, 5)`。
 
 7. **`UniformTuran.cor_unimarg`**（[UniformMarginals.lean](MathPaper/UniformTuran/UniformMarginals.lean#L308)）：
-   - 参数 `m : ℕ, 3 ≤ m` 对应 $k = m+1 \ge 4$，给出均匀边缘分布下 `eventProb μ (GoodWord (R_id m q))` 的精确上界与可达性。
+   - 参数 `m : ℕ, 3 ≤ m` 对应 `k = m + 1 ≥ 4`，给出均匀边缘分布下 `eventProb μ (GoodWord (R_id m q))` 的精确上界与可达性。
 
 8. **`UniformTuran.standardTemplateLocalComparisonTarget_holds`**（[Section7LocalMain.lean](MathPaper/UniformTuran/Section7LocalMain.lean#L409)）：
    - 证明 `StandardTemplateLocalComparisonTarget`（[Section7LocalMain.lean](MathPaper/UniformTuran/Section7LocalMain.lean#L381)），完整给出
@@ -172,7 +172,7 @@
 
 | 论文符号 | Lean 定义 | 文件与行号 | 语义一致性 |
 | --- | --- | --- | --- |
-| $q = \chi(F)-1$ | `qOf F := (F.chromaticNumber).toNat - 1` | [StatementDefs.lean](MathPaper/UniformTuran/StatementDefs.lean#L18) | 一致（有限有边图 $\chi(F) \ge 2$） |
+| $q = \chi(F)-1$ | `qOf F := (F.chromaticNumber).toNat - 1` | [StatementDefs.lean](MathPaper/UniformTuran/StatementDefs.lean#L18) | 一致（有限有边图满足 `χ(F) ≥ 2`） |
 | $S_F^{(k)}$ | `suspension F k` on `β ⊕ Fin (k - 2)` | [Basic.lean](MathPaper/UniformTuran/Basic.lean#L77) | 一致 |
 | $\pi_{\mathrm u}^{(k-2)}(G)$ | `uniformTuránDensity k G` | [Basic.lean](MathPaper/UniformTuran/Basic.lean#L35-L63) | 一致（`IsDense` 对全体 `J` 量化但 `kCoreEdges k J` 只读取 `(k-2)`-子集，数学等价） |
 | $P_j(y)$ | `Pj j y`（用 `Nat.stirlingSecond j i`） | [Polynomials.lean](MathPaper/UniformTuran/Polynomials.lean#L24) | 一致 |
@@ -266,7 +266,7 @@
 
 ## 6. 证明链连通性核查
 
-确认不存在“空壳包装”或“无关定理替换”：
+确认不存在仅有形式包装或与论文目标不一致的替代证明：
 
 - **`thm_general_holds`**（[TheoremGeneral.lean](MathPaper/UniformTuran/TheoremGeneral.lean#L536)）：`thm_palette` → `auxLoopless_of_admissible` / `auxTFree_of_admissible` → `weights_bound_exists` → `layerA0_nonneg` / `layerA0_le_two_mul_layerT` → `general_penalty_half_complete`（内部经由 `closure_master`、`functional_expansion_of_sum_identities`、`variance_bound`）；偶数下界来自 `even_lower_bound_chromatic`。
 - **`thm_general_small_holds`**（[TheoremGeneralSmall.lean](MathPaper/UniformTuran/TheoremGeneralSmall.lean#L17)）：分别调用 `admissible_palette_density_le_Bk_4`、`admissible_palette_density_le_Bk_5`、`admissible_palette_density_le_Bk_6`，并辅以独立导出的精确附录定理 `prop_penalty`、`lem_k5_forests`、`prop_k5_penalty`、`lem_six_counts`、`lem_k6_estimates`、`k6_penalty_exact`。
@@ -283,13 +283,13 @@
   2. `bk k 0 = 0`（[Polynomials.lean](MathPaper/UniformTuran/Polynomials.lean#L29)），所有引用均在 $h > 0$ 下成立，无影响。
   3. `cor_unimarg` 以 `m = k - 1 ≥ 3` 为参数，与 $k \ge 4$ 等价。
   4. `cor_loss` 第 2、3 分量对 `xstar ∈ [1/2, 3/2]` 且满足 `stationaryEquation` 全称量化；结合 `thm_main` 的存在唯一性与论文等价。
-- **显式外部边界**：仅保留 2 条外部文献公理 `thm_palette` 与 `directed_turan_unweighted`，以及第 11 节非命题化的开放问题讨论。工程中未导入的旧草稿 `ForestTaylorBase.lean` 已从发布源码包中排除。
+- **显式外部边界**：仅保留 2 条外部文献公理 `thm_palette` 与 `directed_turan_unweighted`，以及第 11 节非命题化的开放问题讨论。未导入的历史冗余文件 `ForestTaylorBase.lean` 已从发布版本中移除。
 
 ---
 
 ## 8. 审计演进摘要
 
-| 指标 | 初审基线 | 高性价比精修后 | 最终版 |
+| 指标 | 初始基线 | 公理与内核修订后 | 最终版本 |
 | --- | :---: | :---: | :---: |
 | 导入模块数（含根 `MathPaper.lean`） | 163 | 163 | **170**（113,084 LOC） |
 | 项目自定义 `axiom` 数 | 3 | **2** | **2** |
