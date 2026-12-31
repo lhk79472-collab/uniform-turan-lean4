@@ -1,6 +1,6 @@
 # Uniform Turán Densities of Graph Suspensions — Lean 4 形式化工程
 
-本仓库是论文 **《Uniform Turán densities of graph suspensions》** 的完整 Lean 4 形式化工程（全篇无死角版）。全部带编号主定理、推论、第 8 节局部比较、附录 A.1/A.2/A.3 精确计数与惩罚定理、小参数备注、反例、第 9.1 节显式公式、第 11 节 `q = 3` 下界对比以及附录 B 全部有限计数验证均已形式化并通过全量核验。
+本仓库是论文 **《Uniform Turán densities of graph suspensions》** 的完整 Lean 4 形式化工程。全部带编号主定理、推论、第 8 节局部比较、附录 A.1/A.2/A.3 精确计数与惩罚定理、小参数备注、反例、第 9.1 节显式公式、第 11 节 `q = 3` 下界对比以及附录 B 全部有限计数验证均已形式化并通过全量核验。
 
 ## 工程规模与环境
 
